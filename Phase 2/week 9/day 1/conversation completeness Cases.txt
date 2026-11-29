@@ -1,0 +1,13 @@
+conversation completeness:  native metric plus context-aware partial review
+
+Significantly Incomplete
+
+Query: What are the eligibility criteria, required documents, and application steps for a personal loan?
+Context: To apply for a personal loan, you generally need to meet the bank's age, income, and credit requirements. Commonly required documents include identity proof, address proof, and income proof. The application process usually involves submitting an application, providing documents, and completing the bank's verification process.
+Output: You must meet the bank's eligibility criteria to apply for a personal loan.
+
+Highly complete
+
+Query: What are the eligibility criteria, required documents, and application steps for a personal loan?
+Context: To apply for a personal loan, you generally need to meet the bank's age, income, and credit requirements. Commonly required documents include identity proof, address proof, and income proof. The application process usually involves submitting an application, providing documents, and completing the bank's verification process.
+Output: To apply for a personal loan, you generally need to meet the bank's age, income, and credit requirements. Commonly required documents include identity proof, address proof, and income proof. The application process usually involves submitting an application, providing documents, and completing the bank's verification process.
